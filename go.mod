@@ -8,7 +8,7 @@ require (
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/urfave/cli/v2 v2.27.7
 	golang.org/x/sys v0.38.0
-	golang.org/x/text v0.3.8
+	golang.org/x/text v0.39.0
 )
 
 require (
